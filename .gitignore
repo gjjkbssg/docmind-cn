@@ -1,0 +1,11 @@
+.claude/settings.local.json
+backend/storage/config/settings.json
+backend/storage/raw/
+backend/storage/chroma/
+backend/storage/sqlite/
+.venv/
+frontend/node_modules/
+frontend/dist/
+backend/.pytest_cache/
+__pycache__/
+.env
